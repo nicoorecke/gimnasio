@@ -1,0 +1,180 @@
+.hero {
+  padding: 14rem 3rem 6rem;
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: end;
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6vw, 6rem);
+  line-height: 1;
+  margin-bottom: 2rem;
+}
+
+.heroRight p {
+  color: var(--gray-light);
+  font-size: 1rem;
+  line-height: 1.9;
+  margin-bottom: 1.5rem;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--gray-mid);
+  margin: 6rem 0;
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ── VALUES ── */
+.values {
+  padding: 0 3rem 6rem;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.sectionLabel {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 1rem;
+}
+
+.sectionTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  margin-bottom: 4rem;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5px;
+  background: var(--gray-mid);
+}
+
+.valueCard {
+  background: var(--black);
+  padding: 3rem;
+  transition: background 0.3s;
+}
+
+.valueCard:hover {
+  background: var(--gray);
+}
+
+.valueNum {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  color: var(--red);
+  line-height: 1;
+  opacity: 0.3;
+  margin-bottom: 1rem;
+}
+
+.valueCard h3 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  margin-bottom: 0.75rem;
+}
+
+.valueCard p {
+  color: var(--gray-light);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+/* ── TEAM ── */
+.team {
+  background: var(--gray);
+  padding: 8rem 3rem;
+}
+
+.teamInner {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-top: 4rem;
+}
+
+.memberCard {
+  position: relative;
+}
+
+.memberAvatar {
+  width: 100%;
+  aspect-ratio: 3/4;
+  background: var(--gray-mid);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  font-family: var(--font-display);
+  font-size: 5rem;
+  color: rgba(255,255,255,0.1);
+}
+
+.memberCard h3 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.25rem;
+}
+
+.memberCard p {
+  color: var(--red);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 1024px) {
+  .teamGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    padding: 10rem 1.5rem 4rem;
+  }
+
+  .values {
+    padding: 0 1.5rem 4rem;
+  }
+
+  .valuesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .team {
+    padding: 5rem 1.5rem;
+  }
+
+  .teamGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
